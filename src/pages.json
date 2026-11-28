@@ -1,0 +1,148 @@
+{
+	"pages": [
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "桑榆心坊 · 登录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/elder/home",
+			"style": {
+				"navigationBarTitleText": "桑榆心坊",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/elder/passbook",
+			"style": { "navigationBarTitleText": "我的时光存折" }
+		},
+		{
+			"path": "pages/elder/stories",
+			"style": { "navigationBarTitleText": "听故事" }
+		},
+		{
+			"path": "pages/elder/story-detail",
+			"style": { "navigationBarTitleText": "故事" }
+		},
+		{
+			"path": "pages/elder/class",
+			"style": { "navigationBarTitleText": "数字课堂" }
+		},
+		{
+			"path": "pages/elder/class-detail",
+			"style": { "navigationBarTitleText": "学一学" }
+		},
+		{
+			"path": "pages/elder/family",
+			"style": { "navigationBarTitleText": "联系家人" }
+		},
+		{
+			"path": "pages/family/home",
+			"style": { "navigationBarTitleText": "子女端 · 首页" }
+		},
+		{
+			"path": "pages/family/passbook",
+			"style": { "navigationBarTitleText": "代查时光存折" }
+		},
+		{
+			"path": "pages/family/stories",
+			"style": { "navigationBarTitleText": "口述成果" }
+		},
+		{
+			"path": "pages/family/calendar",
+			"style": { "navigationBarTitleText": "活动与陪伴日历" }
+		},
+		{
+			"path": "pages/family/companion",
+			"style": { "navigationBarTitleText": "AI温情陪伴" }
+		},
+		{
+			"path": "pages/gov/home",
+			"style": { "navigationBarTitleText": "基层治理看板" }
+		},
+		{
+			"path": "pages/gov/ledger",
+			"style": { "navigationBarTitleText": "分层需求台账" }
+		},
+		{
+			"path": "pages/gov/points",
+			"style": { "navigationBarTitleText": "乡邻积分池 · 月度公示" }
+		},
+		{
+			"path": "pages/gov/watchlist",
+			"style": { "navigationBarTitleText": "关注名单" }
+		},
+		{
+			"path": "pages/gov/feedback",
+			"style": { "navigationBarTitleText": "效果反馈" }
+		},
+		{
+			"path": "pages/volunteer/home",
+			"style": { "navigationBarTitleText": "志愿者工作台" }
+		},
+		{
+			"path": "pages/volunteer/workflow",
+			"style": { "navigationBarTitleText": "六步运行流程" }
+		},
+		{
+			"path": "pages/volunteer/archive",
+			"style": { "navigationBarTitleText": "老人建档" }
+		},
+		{
+			"path": "pages/volunteer/checkin",
+			"style": { "navigationBarTitleText": "活动签到与积分录入" }
+		},
+		{
+			"path": "pages/volunteer/visit",
+			"style": { "navigationBarTitleText": "探访记录" }
+		},
+		{
+			"path": "pages/service/hub",
+			"style": { "navigationBarTitleText": "五阶认可服务中心" }
+		},
+		{
+			"path": "pages/service/digital",
+			"style": { "navigationBarTitleText": "银龄数字工坊" }
+		},
+		{
+			"path": "pages/service/oral",
+			"style": { "navigationBarTitleText": "口述人生 · 生命叙事" }
+		},
+		{
+			"path": "pages/service/craft",
+			"style": { "navigationBarTitleText": "乡艺相传 · 代际传授" }
+		},
+		{
+			"path": "pages/service/market",
+			"style": { "navigationBarTitleText": "乡味电商 · 价值转化" }
+		},
+		{
+			"path": "pages/service/companion",
+			"style": { "navigationBarTitleText": "AI温情陪伴" }
+		},
+		{
+			"path": "pages/points/pool",
+			"style": { "navigationBarTitleText": "乡邻积分池 · 兑换" }
+		},
+		{
+			"path": "pages/pair/passport",
+			"style": { "navigationBarTitleText": "城乡银龄搭档护照" }
+		},
+		{
+			"path": "pages/compliance/index",
+			"style": { "navigationBarTitleText": "知情同意与伦理边界" }
+		},
+		{
+			"path": "pages/mine/index",
+			"style": { "navigationBarTitleText": "我的" }
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "桑榆心坊",
+		"navigationBarBackgroundColor": "#B5651D",
+		"backgroundColor": "#FAF4E8"
+	}
+}

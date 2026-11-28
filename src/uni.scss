@@ -1,0 +1,17 @@
+/* 桑榆心坊 · 暖色调乡土风主题 */
+$sy-bg: #FAF4E8;          /* 暖米底 */
+$sy-card: #FFFFFF;
+$sy-primary: #C05F2E;     /* 赭石 */
+$sy-primary-dark: #9A4A22;
+$sy-gold: #E3A72F;        /* 麦田金 */
+$sy-leaf: #7A8B5C;        /* 青瓦绿 */
+$sy-persimmon: #B5493A;   /* 柿红 */
+$sy-text: #4A3728;        /* 深棕 */
+$sy-text-light: #8A7563;
+$sy-border: #EDE0CC;
+
+/* uni-app 内置常用变量覆盖 */
+$uni-color-primary: $sy-primary;
+$uni-bg-color: $sy-bg;
+$uni-text-color: $sy-text;
+$uni-border-color: $sy-border;
